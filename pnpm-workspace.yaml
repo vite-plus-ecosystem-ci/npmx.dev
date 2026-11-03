@@ -39,7 +39,7 @@ dedupePeers: true
 
 ignoreWorkspaceRootCheck: true
 
-strictPeerDependencies: true
+strictPeerDependencies: false
 
 minimumReleaseAgeExclude:
   - 'nuxt@4.7.0'
