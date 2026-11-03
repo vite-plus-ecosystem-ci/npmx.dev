@@ -32,7 +32,7 @@ jobs:
         with:
           node-version-file: .node-version
           cache: true
-          sfw: true
+          sfw: false # Ecosystem-ci smoke test: sfw breaks the bridge registry download (vite-plus#3031)
 
       - name: 🧪 Run Chromatic Visual and Accessibility Tests
         uses: chromaui/action@b89b03bdfe16d94ac5117dde8d322d02d278d9ff # v19.0.3

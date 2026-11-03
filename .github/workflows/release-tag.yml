@@ -68,7 +68,7 @@ jobs:
         if: steps.check.outputs.skip == 'false'
         uses: voidzero-dev/setup-vp@18364cd6654b7cbd8e66ce9e864c858e19681f28 # v1.23.1
         with:
-          sfw: true
+          sfw: false # Ecosystem-ci smoke test: sfw breaks the bridge registry download (vite-plus#3031)
           run-install: |
             - args: ['--filter', '.', '--ignore-scripts']
 
@@ -115,7 +115,7 @@ jobs:
       - name: 📦 Install dependencies
         uses: voidzero-dev/setup-vp@18364cd6654b7cbd8e66ce9e864c858e19681f28 # v1.23.1
         with:
-          sfw: true
+          sfw: false # Ecosystem-ci smoke test: sfw breaks the bridge registry download (vite-plus#3031)
           run-install: |
             - args: ['--filter', 'npmx-connector...']
 
