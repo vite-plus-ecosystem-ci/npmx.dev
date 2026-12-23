@@ -28,8 +28,8 @@ catalogs:
     'storybook-i18n': '^11.0.1'
 
   vite-plus:
-    'vite': npm:@voidzero-dev/vite-plus-core@8.4.4001
-    'vite-plus': 1.11.1
+    'vite': npm:@voidzero-dev/vite-plus-core@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+    'vite-plus': 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
     'vitest': 5.1.2
     '@vitest/browser-playwright': 5.1.2
     '@vitest/coverage-v8': 5.1.2
@@ -73,6 +73,16 @@ minimumReleaseAgeExclude:
   - '@storybook/builder-vite@11.1.0'
   - '@storybook/vue3-vite@11.1.0'
   - '@storybook/vue3@11.1.0'
+  - '@voidzero-dev/vite-plus-core@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-darwin-arm64@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-darwin-x64@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-linux-arm64-gnu@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-linux-arm64-musl@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-linux-x64-gnu@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-linux-x64-musl@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-win32-arm64-msvc@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-win32-x64-msvc@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - vite-plus@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
 
 minimumReleaseAgeExcludePrune: true
 
@@ -104,10 +114,8 @@ shellEmulator: true
 peerDependencyRules:
   allowAny:
     - vite
-    - vitest
   allowedVersions:
     vite: '*'
-    vitest: '*'
     nuxt: '5.0.0-alpha.0'
     'storybook>vite-plus': '1.11.1'
     '@storybook/vue3>typescript': '6.0.3-tsgo.7.1.2.bridge.1'
